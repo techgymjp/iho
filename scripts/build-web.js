@@ -35,7 +35,7 @@ if (APP) {
   if (PRODUCTION) jsStrips.push(jsBlock('ads:test'));
   const htmlStrip = /[ \t]*<!-- web-only -->[\s\S]*?<!-- \/web-only -->[ \t]*\n?/g;
   // 取り除き忘れがあればビルドを止める
-  const banned = [/web-only/, /__game/, /params\.get\(/];
+  const banned = [/web-only/, /__game/, /params\.get\(/, /play\.google\.com/, /Google Play/];
   if (PLATFORM === 'ios') banned.push(/backButton/, /platform:android/);
   if (PLATFORM === 'android') banned.push(/platform:ios/);
   if (PRODUCTION) banned.push(/3940256099942544/); // Google のテスト用 ID

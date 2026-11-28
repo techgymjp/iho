@@ -15,6 +15,9 @@ window.I18N = (() => {
       'title.howto': '遊び方',
       'title.soundOn': '🔊 サウンド ON',
       'title.soundOff': '🔇 サウンド OFF',
+      // web-only:start
+      'title.android': 'Android アプリ版（Google Play）',
+      // web-only:end
       'title.stats': 'プレイ {plays}回 ・ 累計売上 {sales}',
       'title.disclaimer': '※本作はフィクションです。実在の人物・団体・店舗・事件とは関係ありません。現実の無許可営業は法律で禁止されています。',
       'legal.privacy': 'プライバシーポリシー',
@@ -83,6 +86,9 @@ window.I18N = (() => {
       'title.howto': 'How to play',
       'title.soundOn': '🔊 Sound ON',
       'title.soundOff': '🔇 Sound OFF',
+      // web-only:start
+      'title.android': 'Android app (Google Play)',
+      // web-only:end
       'title.stats': 'Played {plays} times · Total sales {sales}',
       'title.disclaimer': 'This game is fiction. Any resemblance to real people, organizations, businesses or events is coincidental. Running such a business without a license is illegal in real life.',
       'legal.privacy': 'Privacy policy',
