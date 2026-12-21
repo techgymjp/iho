@@ -19,8 +19,8 @@
   <!-- ===== TITLE ===== -->
   <section id="screen-title" class="screen active">
     <div class="title-logo">
-      <div class="logo-sub" data-i18n="title.sub">架空の繁華街「ネオン横丁」</div>
-      <h1 class="logo" data-i18n-html="title.logo">摘発<br>カウントダウン</h1>
+      <div class="logo-sub" data-fit data-i18n="title.sub">架空の繁華街「ネオン横丁」</div>
+      <h1 class="logo" data-fit data-i18n-html="title.logo">摘発<br>カウントダウン</h1>
       <div class="logo-catch" data-i18n="title.catch">表向きは、ただのバー。</div>
     </div>
     <div class="best-box">BEST SCORE <b id="title-best">0</b><small id="title-stats"></small></div>
@@ -29,7 +29,7 @@
       <button class="btn btn-ghost" id="btn-howto" data-i18n="title.howto">遊び方</button>
       <button class="btn btn-ghost" id="btn-sound">🔊 サウンド ON</button>
     </div>
-    <div class="lang-sel"><button class="lang-btn" data-lang="ja">日本語</button><button class="lang-btn" data-lang="en">English</button></div>
+    <div class="lang-sel"><span class="lang-icon" aria-hidden="true">🌐</span><select class="lang-select" id="lang-select" aria-label="Language"></select></div>
     <!-- web-only -->
     <a class="store-link" href="https://play.google.com/store/apps/details?id=jp.techgym.iho" target="_blank" rel="noopener" data-i18n="title.android">Android アプリ版（Google Play）</a>
     <!-- /web-only -->
@@ -104,6 +104,21 @@
   </div>
 </div>
 <script src="js/config.js"></script>
+<script src="js/lang/ja.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/lang/es.js"></script>
+<script src="js/lang/pt.js"></script>
+<script src="js/lang/de.js"></script>
+<script src="js/lang/fr.js"></script>
+<script src="js/lang/it.js"></script>
+<script src="js/lang/ko.js"></script>
+<script src="js/lang/zh-TW.js"></script>
+<script src="js/lang/id.js"></script>
+<script src="js/lang/ru.js"></script>
+<script src="js/lang/vi.js"></script>
+<script src="js/lang/tr.js"></script>
+<script src="js/lang/th.js"></script>
+<script src="js/lang/ar.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/ads-config.js"></script>
 <script src="js/build-info.js"></script>

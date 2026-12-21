@@ -6,7 +6,7 @@
 - Bundle ID：`jp.techgym.iho`（Android と同じ）
 - チーム：Team ID `GNM3VTX9YG`（Xcode の設定に入れてあります）。Apple Developer には**個人で登録**しています（App Store の販売元は個人名になります）
 - 対応端末：iPhone（**縦画面固定**）。iPad では iPhone 用の画面で動きます
-- 言語：日本語・英語（端末の言語に合わせて切り替わる。タイトル画面でも切り替えられる）。ホーム画面の名前は「摘発カウントダウン」／「Raid Countdown」
+- 言語：ゲーム内は15言語（端末の言語に合わせて切り替わる。タイトル画面の一覧でも切り替えられる）。ホーム画面の名前は「摘発カウントダウン」／「Raid Countdown」（日本語・英語のみ）
 - 広告：AdMob（iOS 用のアプリと広告ユニット）。バナー・インタースティシャル・リワード（もみ消し）。起動時に「トラッキングの許可」の確認画面が出ます
 
 ---
@@ -124,7 +124,7 @@ Google の「Apple の App Store のデータ開示要件への準備」（AdMob
 ```
 1. Purpose and audience: Raid Countdown (摘発カウントダウン) is a free one-tap casual game for adults. In a fictional bar, tap guests to serve drinks; when the door chimes and a police officer walks in, tap the hostesses to hide them behind the counter before the officer questions them. Keep the bar open until 5 AM (3 minutes).
 
-2. How to use: No login or account. Tap "START" on the title screen ("How to play" appears the first time). Tap a seated guest to serve a drink; tap a hostess to send her behind the counter (tap again later to return her). Pause button at the top right. Japanese and English (follows the device language; switchable on the title screen).
+2. How to use: No login or account. Tap "START" on the title screen ("How to play" appears the first time). Tap a seated guest to serve a drink; tap a hostess to send her behind the counter (tap again later to return her). Pause button at the top right. 15 languages (device language; switchable on the title screen).
 
 3. External services: Google AdMob (banner, interstitial and rewarded ads) with Google's consent form (UMP) and App Tracking Transparency, and the iOS share sheet. No other services or in-app purchases.
 
@@ -147,7 +147,7 @@ Google の「Apple の App Store のデータ開示要件への準備」（AdMob
 - Interstitial ad: on starting a game, "Retry"/"Title" on the results screen, and "Resume"/"Title" on the pause screen.
 - Banner ad: bottom of the title, how-to-play, pause and results screens only, never during play.
 - "Ad settings" link: always on the title screen; it opens Google's consent form where required (e.g. EEA/UK), otherwise it says no settings are needed.
-- Language buttons switch Japanese/English; leaving the app pauses the game.
+- The language menu switches among 15 languages; leaving the app pauses the game.
 To see the busted and results screens quickly: tap START and do not tap the hostesses when an officer walks in.
 The app contains no debug menu, no test switches and no links to other app stores.
 ```

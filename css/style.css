@@ -356,15 +356,23 @@ body.native .modal { padding-bottom: calc(56 * var(--u)); }
 .redo .btn { font-size: calc(16 * var(--u)); }
 
 /* ---------- 言語の切り替え ---------- */
-.lang-sel { display: flex; gap: calc(6 * var(--u)); }
-.lang-btn {
-  font-size: calc(12 * var(--u)); font-weight: 700; padding: calc(5 * var(--u)) calc(12 * var(--u)); border-radius: 99px;
-  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.3); color: #ddd;
+.lang-sel { display: flex; align-items: center; gap: calc(6 * var(--u)); }
+.lang-icon { font-size: calc(14 * var(--u)); }
+.lang-select {
+  font-family: var(--font); font-size: calc(13 * var(--u)); font-weight: 700; padding: calc(5 * var(--u)) calc(28 * var(--u)) calc(5 * var(--u)) calc(14 * var(--u));
+  border-radius: 99px; color: #fff; background: rgba(255, 46, 136, 0.25) no-repeat right calc(10 * var(--u)) center / calc(10 * var(--u)) auto;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23fff'/%3E%3C/svg%3E");
+  border: 1px solid var(--pink); -webkit-appearance: none; appearance: none; max-width: 70vw;
 }
-.lang-btn.sel { background: rgba(255, 46, 136, 0.35); border-color: var(--pink); color: #fff; }
-html[lang="en"] .logo { font-size: calc(46 * var(--u)); letter-spacing: 0.04em; }
-html[lang="en"] .howto p { font-size: calc(15.5 * var(--u)); }
-html[lang="en"] .disclaimer { font-size: calc(8 * var(--u)); }
+[dir="rtl"] .lang-select { padding: calc(5 * var(--u)) calc(14 * var(--u)) calc(5 * var(--u)) calc(28 * var(--u)); background-position: left calc(10 * var(--u)) center; }
+.lang-select option { color: #000; background: #fff; }
+html:not([lang="ja"]) .logo { font-size: calc(46 * var(--u)); letter-spacing: 0.04em; }
+html:not([lang="ja"]) .howto p { font-size: calc(15.5 * var(--u)); }
+html:not([lang="ja"]) .disclaimer { font-size: calc(8 * var(--u)); }
+/* 漢字・ハングル・タイ文字・アラビア文字は字間を広げない */
+html[lang="ko"] .logo, html[lang="zh-TW"] .logo { letter-spacing: 0; }
+/* タイ文字・アラビア文字は字間を空けると文字のつながりが崩れるので、すべて詰める */
+html[lang="th"] *, html[lang="ar"] * { letter-spacing: 0 !important; }
 
 /* ---------- 結果画面のシェア（X は Web 版だけ） ---------- */
 .share-row { display: flex; gap: calc(8 * var(--u)); }

@@ -40,7 +40,7 @@ if (APP) {
   if (PLATFORM === 'android') banned.push(/platform:ios/);
   if (PRODUCTION) banned.push(/3940256099942544/); // Google のテスト用 ID
   const problems = [];
-  const files = ['index.html', ...fs.readdirSync(path.join(out, 'js')).map((f) => path.join('js', f))];
+  const files = ['index.html', ...fs.readdirSync(path.join(out, 'js'), { recursive: true }).map((f) => path.join('js', f))];
   for (const name of files) {
     const file = path.join(out, name), ext = path.extname(name);
     if (ext !== '.js' && ext !== '.html') continue;

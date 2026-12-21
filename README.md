@@ -23,7 +23,8 @@ PC では 1〜3＝キャスト、Q/W/E＝お酒。
 ```
 index.html            画面（タイトル／ゲーム／結果）
 css/style.css         ネオン調UI（9:16、セーフエリア対応、縦長端末は9:21まで拡張）
-js/i18n.js            日本語・英語の文言（端末の言語で自動切り替え、タイトル画面で変更可）
+js/i18n.js            言語の切り替え（端末の言語で自動選択、タイトル画面の一覧で変更可。アラビア語は右から左）
+js/lang/<言語>.js     15言語の文言（ja en es pt de fr it ko zh-TW id ru vi tr th ar）
 js/config.js          調整値を集約（時間・来客・売上・イベント・スコア・広告）
 js/game.js            ゲーム本体（状態遷移・時間・来客・イベント・描画・保存・広告ダミー）
 manifest.webmanifest  ホーム画面追加用
@@ -42,7 +43,7 @@ python3 -m http.server 8000
 Settings → Pages → Source を「Deploy from a branch」、Branch を `main` / `(root)` に設定。
 
 ## Android アプリ
-- パッケージ名：`jp.techgym.iho`／アプリ名：摘発カウントダウン（英語：Raid Countdown）
+- パッケージ名：`jp.techgym.iho`／アプリ名：摘発カウントダウン（英語：Raid Countdown。ほかの言語は android/app/src/main/res/values-<言語>/strings.xml）
 - 構成：Capacitor 8（`@capacitor/app`・`@capacitor/share`・`@capacitor-community/admob`）。ゲームのファイルはアプリに同梱（オフラインで遊べる）
 - 動作確認用 APK（デバッグ署名・テスト広告）：
   - リリース画面：https://github.com/techgymjp/iho/releases/tag/android-latest

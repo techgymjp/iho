@@ -32,7 +32,10 @@
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
   function lerp(a, b, t) { return a + (b - a) * t; }
   function easeInOut(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
-  function yen(n) { return (n < 0 ? '-' : '') + '¥' + Math.abs(Math.round(n)).toLocaleString('ja-JP'); }
+  function yen(n) {
+    const v = (n < 0 ? '-' : '') + '¥' + Math.abs(Math.round(n)).toLocaleString('ja-JP');
+    return window.I18N && I18N.rtl ? '\u2066' + v + '\u2069' : v; // 右から左の言語では金額の並びを保つ
+  }
   function $(id) { return document.getElementById(id); }
   function mulberry32(a) {
     return function () {
@@ -1395,7 +1398,7 @@
   // ブラウザの制約で、最初のタップ時にBGMを開始する
   document.addEventListener('pointerdown', () => Sound.init(), { once: false, passive: true });
   // 言語の切り替え（タイトル画面）
-  document.querySelectorAll('[data-lang]').forEach((el) => el.addEventListener('click', () => { Sound.init(); Sound.tick(); I18N.setLang(el.dataset.lang); }));
+  { const sel = $('lang-select'); I18N.fillSelect(sel); sel.addEventListener('change', () => { Sound.init(); Sound.tick(); I18N.setLang(sel.value); }); }
   I18N.onChange(() => { renderTitle(); if (state === STATE.result) showResult(); });
   I18N.apply();
   Storage.load(); resize(); buildBG(); renderTitle();
