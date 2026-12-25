@@ -66,7 +66,7 @@
   'share.title': 'Облава',
   'share.dialog': 'Поделиться результатом',
   'share.redo': ' · замято {n}',
-  'share.bust': '[Облава] Попался в {t}… Выручка {sales}{redo} #RaidCountdown',
-  'share.clear': '[Облава] Продержался до утра! Выручка {sales} · Обманул полицию {passed}×{redo} · Ранг {rank} #RaidCountdown',
+  'share.bust': '[Облава] Попался в {t}… Выручка {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Облава] Продержался до утра! Выручка {sales} · Обманул полицию {passed}×{redo} · Ранг {rank} #RaidCountdown #techgym',
   'stamp': 'ОБЛАВА!',
 };

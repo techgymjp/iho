@@ -66,7 +66,7 @@
   'share.title': 'Batida Policial',
   'share.dialog': 'Compartilhar resultado',
   'share.redo': ' · {n} abafados',
-  'share.bust': '[Batida Policial] Batida às {t}… Vendas {sales}{redo} #RaidCountdown',
-  'share.clear': '[Batida Policial] Cheguei até de manhã! Vendas {sales} · Enganei a polícia {passed}×{redo} · Nível {rank} #RaidCountdown',
+  'share.bust': '[Batida Policial] Batida às {t}… Vendas {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Batida Policial] Cheguei até de manhã! Vendas {sales} · Enganei a polícia {passed}×{redo} · Nível {rank} #RaidCountdown #techgym',
   'stamp': 'BATIDA!',
 };

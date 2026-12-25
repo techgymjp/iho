@@ -66,7 +66,7 @@
   'share.title': '단속 카운트다운',
   'share.dialog': '결과 공유',
   'share.redo': '·무마 {n}회',
-  'share.bust': '【단속 카운트다운】{t}에 단속당했다… 매출 {sales}{redo} #RaidCountdown',
-  'share.clear': '【단속 카운트다운】아침까지 버텼다! 매출 {sales}·경찰을 {passed}회 따돌림{redo}·{rank}랭크 #RaidCountdown',
+  'share.bust': '【단속 카운트다운】{t}에 단속당했다… 매출 {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '【단속 카운트다운】아침까지 버텼다! 매출 {sales}·경찰을 {passed}회 따돌림{redo}·{rank}랭크 #RaidCountdown #techgym',
   'stamp': '단 속 !',
 };

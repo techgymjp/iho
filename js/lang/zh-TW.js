@@ -66,7 +66,7 @@
   'share.title': '臨檢倒數',
   'share.dialog': '分享結果',
   'share.redo': '・壓下來 {n} 次',
-  'share.bust': '【臨檢倒數】{t} 被臨檢了…營業額 {sales}{redo} #RaidCountdown',
-  'share.clear': '【臨檢倒數】撐到早上了！營業額 {sales}・躲過警察 {passed} 次{redo}・{rank} 級 #RaidCountdown',
+  'share.bust': '【臨檢倒數】{t} 被臨檢了…營業額 {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '【臨檢倒數】撐到早上了！營業額 {sales}・躲過警察 {passed} 次{redo}・{rank} 級 #RaidCountdown #techgym',
   'stamp': '臨 檢 ！',
 };

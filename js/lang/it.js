@@ -66,7 +66,7 @@
   'share.title': 'Retata in arrivo',
   'share.dialog': 'Condividi il risultato',
   'share.redo': ' · {n} insabbiamenti',
-  'share.bust': '[Retata in arrivo] Retata alle {t}… Incasso {sales}{redo} #RaidCountdown',
-  'share.clear': '[Retata in arrivo] Arrivato all’alba! Incasso {sales} · Polizia ingannata {passed}×{redo} · Grado {rank} #RaidCountdown',
+  'share.bust': '[Retata in arrivo] Retata alle {t}… Incasso {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Retata in arrivo] Arrivato all’alba! Incasso {sales} · Polizia ingannata {passed}×{redo} · Grado {rank} #RaidCountdown #techgym',
   'stamp': 'RETATA!',
 };

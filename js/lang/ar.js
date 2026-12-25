@@ -66,7 +66,7 @@
   'share.title': 'عدّ تنازلي للمداهمة',
   'share.dialog': 'مشاركة النتيجة',
   'share.redo': ' · التستّر {n}',
-  'share.bust': '[عدّ تنازلي للمداهمة] تمت مداهمتي الساعة {t}… المبيعات {sales}{redo} #RaidCountdown',
-  'share.clear': '[عدّ تنازلي للمداهمة] صمدت حتى الصباح! المبيعات {sales} · خدعت الشرطة {passed}×{redo} · المرتبة {rank} #RaidCountdown',
+  'share.bust': '[عدّ تنازلي للمداهمة] تمت مداهمتي الساعة {t}… المبيعات {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[عدّ تنازلي للمداهمة] صمدت حتى الصباح! المبيعات {sales} · خدعت الشرطة {passed}×{redo} · المرتبة {rank} #RaidCountdown #techgym',
   'stamp': 'مداهمة!',
 };

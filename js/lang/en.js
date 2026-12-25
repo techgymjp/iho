@@ -66,7 +66,7 @@
   'share.title': 'Raid Countdown',
   'share.dialog': 'Share result',
   'share.redo': ' · {n} cover-ups',
-  'share.bust': '[Raid Countdown] Busted at {t}… Sales {sales}{redo} #RaidCountdown',
-  'share.clear': '[Raid Countdown] Made it to morning! Sales {sales} · Fooled the police {passed}×{redo} · Rank {rank} #RaidCountdown',
+  'share.bust': '[Raid Countdown] Busted at {t}… Sales {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Raid Countdown] Made it to morning! Sales {sales} · Fooled the police {passed}×{redo} · Rank {rank} #RaidCountdown #techgym',
   'stamp': 'BUSTED!',
 };

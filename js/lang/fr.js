@@ -66,7 +66,7 @@
   'share.title': 'Descente imminente',
   'share.dialog': 'Partager le résultat',
   'share.redo': ' · {n} affaires étouffées',
-  'share.bust': '[Descente imminente] Descente à {t}… Ventes {sales}{redo} #RaidCountdown',
-  'share.clear': '[Descente imminente] J’ai tenu jusqu’au matin\u00a0! Ventes {sales} · Police dupée {passed}×{redo} · Rang {rank} #RaidCountdown',
+  'share.bust': '[Descente imminente] Descente à {t}… Ventes {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Descente imminente] J’ai tenu jusqu’au matin\u00a0! Ventes {sales} · Police dupée {passed}×{redo} · Rang {rank} #RaidCountdown #techgym',
   'stamp': 'DESCENTE\u00a0!',
 };

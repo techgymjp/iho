@@ -24,7 +24,7 @@
   const plugin = (name) => (NATIVE && window.Capacitor.Plugins ? window.Capacitor.Plugins[name] : null);
   const Ads = window.Ads;
   const REDO_MAX = 1;              // リワード広告の「もみ消し」は 1 ゲーム 1 回まで
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-iho/';   // シェアするページ（Web 版・アプリ共通）
+  const SHARE_URL = 'https://techgymjp.github.io/iho/';   // シェアするページ＝Web 版（GitHub Pages。Web 版・アプリ共通）
   const t = (k, v) => window.I18N.t(k, v);
   const storeName = () => t('store');
 

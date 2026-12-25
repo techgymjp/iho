@@ -66,7 +66,7 @@
   'share.title': 'Redada inminente',
   'share.dialog': 'Compartir resultado',
   'share.redo': ' · {n} encubrimientos',
-  'share.bust': '[Redada inminente] Redada a las {t}… Ventas {sales}{redo} #RaidCountdown',
-  'share.clear': '[Redada inminente] ¡Llegué hasta el amanecer! Ventas {sales} · Engañé a la policía {passed}×{redo} · Rango {rank} #RaidCountdown',
+  'share.bust': '[Redada inminente] Redada a las {t}… Ventas {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Redada inminente] ¡Llegué hasta el amanecer! Ventas {sales} · Engañé a la policía {passed}×{redo} · Rango {rank} #RaidCountdown #techgym',
   'stamp': '¡REDADA!',
 };

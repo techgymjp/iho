@@ -66,7 +66,7 @@
   'share.title': 'นับถอยหลังบุกค้น',
   'share.dialog': 'แชร์ผล',
   'share.redo': ' · ปิดเรื่อง {n} ครั้ง',
-  'share.bust': '[นับถอยหลังบุกค้น] โดนบุกค้นตอน {t}… ยอดขาย {sales}{redo} #RaidCountdown',
-  'share.clear': '[นับถอยหลังบุกค้น] รอดถึงเช้า! ยอดขาย {sales} · หลอกตำรวจ {passed} ครั้ง{redo} · แรงก์ {rank} #RaidCountdown',
+  'share.bust': '[นับถอยหลังบุกค้น] โดนบุกค้นตอน {t}… ยอดขาย {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[นับถอยหลังบุกค้น] รอดถึงเช้า! ยอดขาย {sales} · หลอกตำรวจ {passed} ครั้ง{redo} · แรงก์ {rank} #RaidCountdown #techgym',
   'stamp': 'บุกค้น!',
 };

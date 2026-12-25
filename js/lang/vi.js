@@ -66,7 +66,7 @@
   'share.title': 'Đột kích',
   'share.dialog': 'Chia sẻ kết quả',
   'share.redo': ' · ỉm chuyện {n} lần',
-  'share.bust': '[Đột kích] Bị bắt lúc {t}… Doanh thu {sales}{redo} #RaidCountdown',
-  'share.clear': '[Đột kích] Trụ được đến sáng! Doanh thu {sales} · Qua mặt cảnh sát {passed} lần{redo} · Hạng {rank} #RaidCountdown',
+  'share.bust': '[Đột kích] Bị bắt lúc {t}… Doanh thu {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Đột kích] Trụ được đến sáng! Doanh thu {sales} · Qua mặt cảnh sát {passed} lần{redo} · Hạng {rank} #RaidCountdown #techgym',
   'stamp': 'ĐỘT KÍCH!',
 };

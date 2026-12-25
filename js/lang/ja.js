@@ -66,7 +66,7 @@
   'share.title': '摘発カウントダウン',
   'share.dialog': '結果をシェア',
   'share.redo': '・もみ消し{n}回',
-  'share.bust': '【摘発カウントダウン】{t}に摘発されました…売上{sales}{redo} #摘発カウントダウン',
-  'share.clear': '【摘発カウントダウン】朝まで逃げ切った！売上{sales}・警察を{passed}回やり過ごし{redo}・{rank}ランク #摘発カウントダウン',
+  'share.bust': '【摘発カウントダウン】{t}に摘発されました…売上{sales}{redo} #摘発カウントダウン #techgym',
+  'share.clear': '【摘発カウントダウン】朝まで逃げ切った！売上{sales}・警察を{passed}回やり過ごし{redo}・{rank}ランク #摘発カウントダウン #techgym',
   'stamp': '摘 発 ！',
 };

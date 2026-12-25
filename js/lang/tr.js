@@ -66,7 +66,7 @@
   'share.title': 'Baskın Geri Sayımı',
   'share.dialog': 'Sonucu paylaş',
   'share.redo': ' · {n} örtbas',
-  'share.bust': '[Baskın Geri Sayımı] Saat {t}’de baskın yedim… Satış {sales}{redo} #RaidCountdown',
-  'share.clear': '[Baskın Geri Sayımı] Sabaha kadar dayandım! Satış {sales} · Polisi {passed}× atlattım{redo} · Seviye {rank} #RaidCountdown',
+  'share.bust': '[Baskın Geri Sayımı] Saat {t}’de baskın yedim… Satış {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Baskın Geri Sayımı] Sabaha kadar dayandım! Satış {sales} · Polisi {passed}× atlattım{redo} · Seviye {rank} #RaidCountdown #techgym',
   'stamp': 'BASKIN!',
 };

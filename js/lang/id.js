@@ -66,7 +66,7 @@
   'share.title': 'Hitung Mundur Razia',
   'share.dialog': 'Bagikan hasil',
   'share.redo': ' · {n} kali ditutupi',
-  'share.bust': '[Hitung Mundur Razia] Kena razia pukul {t}… Penjualan {sales}{redo} #RaidCountdown',
-  'share.clear': '[Hitung Mundur Razia] Bertahan sampai pagi! Penjualan {sales} · Mengecoh polisi {passed}×{redo} · Peringkat {rank} #RaidCountdown',
+  'share.bust': '[Hitung Mundur Razia] Kena razia pukul {t}… Penjualan {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Hitung Mundur Razia] Bertahan sampai pagi! Penjualan {sales} · Mengecoh polisi {passed}×{redo} · Peringkat {rank} #RaidCountdown #techgym',
   'stamp': 'RAZIA!',
 };

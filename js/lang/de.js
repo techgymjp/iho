@@ -66,7 +66,7 @@
   'share.title': 'Razzia-Countdown',
   'share.dialog': 'Ergebnis teilen',
   'share.redo': ' · {n}× vertuscht',
-  'share.bust': '[Razzia-Countdown] Um {t} aufgeflogen … Umsatz {sales}{redo} #RaidCountdown',
-  'share.clear': '[Razzia-Countdown] Bis zum Morgen durchgehalten! Umsatz {sales} · Polizei {passed}× getäuscht{redo} · Rang {rank} #RaidCountdown',
+  'share.bust': '[Razzia-Countdown] Um {t} aufgeflogen … Umsatz {sales}{redo} #RaidCountdown #techgym',
+  'share.clear': '[Razzia-Countdown] Bis zum Morgen durchgehalten! Umsatz {sales} · Polizei {passed}× getäuscht{redo} · Rang {rank} #RaidCountdown #techgym',
   'stamp': 'RAZZIA!',
 };
